@@ -1,0 +1,18 @@
+C:\Октавио\Для колледжа\МДК\EquipmentReplacement\EquipmentReplacement\bin\Debug\EquipmentReplacement.exe.config
+C:\Октавио\Для колледжа\МДК\EquipmentReplacement\EquipmentReplacement\bin\Debug\EquipmentReplacement.exe
+C:\Октавио\Для колледжа\МДК\EquipmentReplacement\EquipmentReplacement\bin\Debug\EquipmentReplacement.pdb
+C:\Октавио\Для колледжа\МДК\EquipmentReplacement\EquipmentReplacement\obj\Debug\EquipmentReplacement.csproj.AssemblyReference.cache
+C:\Октавио\Для колледжа\МДК\EquipmentReplacement\EquipmentReplacement\obj\Debug\EquipmentReplacement.Properties.Resources.resources
+C:\Октавио\Для колледжа\МДК\EquipmentReplacement\EquipmentReplacement\obj\Debug\EquipmentReplacement.csproj.GenerateResource.cache
+C:\Октавио\Для колледжа\МДК\EquipmentReplacement\EquipmentReplacement\obj\Debug\EquipmentReplacement.csproj.CoreCompileInputs.cache
+C:\Октавио\Для колледжа\МДК\EquipmentReplacement\EquipmentReplacement\obj\Debug\EquipmentReplacement.exe
+C:\Октавио\Для колледжа\МДК\EquipmentReplacement\EquipmentReplacement\obj\Debug\EquipmentReplacement.pdb
+C:\Users\Октавио\Desktop\Тема1\src\EquipmentReplacement\EquipmentReplacement\bin\Debug\EquipmentReplacement.exe.config
+C:\Users\Октавио\Desktop\Тема1\src\EquipmentReplacement\EquipmentReplacement\bin\Debug\EquipmentReplacement.exe
+C:\Users\Октавио\Desktop\Тема1\src\EquipmentReplacement\EquipmentReplacement\bin\Debug\EquipmentReplacement.pdb
+C:\Users\Октавио\Desktop\Тема1\src\EquipmentReplacement\EquipmentReplacement\obj\Debug\EquipmentReplacement.csproj.AssemblyReference.cache
+C:\Users\Октавио\Desktop\Тема1\src\EquipmentReplacement\EquipmentReplacement\obj\Debug\EquipmentReplacement.Properties.Resources.resources
+C:\Users\Октавио\Desktop\Тема1\src\EquipmentReplacement\EquipmentReplacement\obj\Debug\EquipmentReplacement.csproj.GenerateResource.cache
+C:\Users\Октавио\Desktop\Тема1\src\EquipmentReplacement\EquipmentReplacement\obj\Debug\EquipmentReplacement.csproj.CoreCompileInputs.cache
+C:\Users\Октавио\Desktop\Тема1\src\EquipmentReplacement\EquipmentReplacement\obj\Debug\EquipmentReplacement.exe
+C:\Users\Октавио\Desktop\Тема1\src\EquipmentReplacement\EquipmentReplacement\obj\Debug\EquipmentReplacement.pdb
